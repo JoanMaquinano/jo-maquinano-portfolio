@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Joan Maquinano | Certified Data Engineer</title>
-  <meta name="description" content="Joan Maquinano is a Databricks Certified Data Engineer building reliable data pipelines, analytics-ready datasets, and data quality solutions with Python, PySpark, and SQL." />
+  <meta name="description" content="Joan Maquinano is a Databricks Certified Data Engineer building reliable pipelines, governed datasets, and analytics-ready data solutions with PySpark and SQL." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Joan Maquinano | Certified Data Engineer" />
-  <meta property="og:description" content="Explore Joan Maquinano’s data engineering projects, case studies, and experience building reliable pipelines and analytics-ready data." />
+  <meta property="og:description" content="Explore Joan Maquinano’s data engineering projects, case studies, and experience building reliable pipelines, governed datasets, and analytics-ready data." />
   <meta property="og:url" content="https://joanmaquinano.github.io/jo-maquinano-portfolio/" />
   <link rel="canonical" href="https://joanmaquinano.github.io/jo-maquinano-portfolio/" />
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
@@ -331,7 +331,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center top;
+      object-position: 50% 58%;
       border: 1px solid var(--border);
       border-radius: 1rem;
       box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
@@ -461,6 +461,17 @@
       border: 1px solid #e5dcd7;
       border-radius: 12px;
       background: #fffdfa;
+    }
+
+    .experience-logo-text {
+      display: grid;
+      place-items: center;
+      padding: 0;
+      color: #a100ff;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
     }
 
     .experience-content {
@@ -716,30 +727,31 @@
     <div class="row align-items-stretch g-4 reveal">
       <div class="col-md-5 text-center d-flex justify-content-center align-items-stretch">
         <div class="about-photo">
-          <img src="assets/images/about/joan-professional-portrait.jpg" alt="Joan Maquinano in a cream blazer" class="img-fluid profile-img" />
+          <img src="assets/images/about/joan-professional-portrait.jpg?v=20261223" alt="Joan Maquinano standing outdoors on a staircase" class="img-fluid profile-img" />
         </div>
       </div>
 
       <div class="col-md-7">
         <div class="about-panel">
           <div class="about-header">
-            <div class="hero-chip">Open to Data & Tech Roles</div>
             <h1 class="section-title">Hi, I’m Maki</h1>
           </div>
 
           <div class="about-copy">
             <p class="about-lead">
-              <strong>Data Engineer with 3+ years of experience across data analysis, SQL reporting,
-              and large-scale data quality assurance. Databricks Certified Data Engineer Associate
-              with a 96% certification score.</strong>
+              <strong>Data Engineer with 4+ years of experience delivering reliable data pipelines,
+              validating large datasets, and building analytics-ready foundations. Databricks
+              Certified Data Engineer Associate with a 96% certification score.</strong>
             </p>
             <p class="muted">
-              I build reliable data workflows using Databricks, PySpark, SQL, ETL pipelines, and
-              dimensional modeling, with a focus on accurate, analytics-ready data.
+              I design and improve end-to-end data workflows across Databricks, PySpark, SQL,
+              and dimensional modeling, with strong attention to data quality, traceability,
+              reconciliation, and operational reliability.
             </p>
             <p class="muted">
-              My background is in biology and ecological research, and I bring that evidence-first
-              approach to sustainability data, research databases, and data engineering.
+              My background in biology and research brings a structured, evidence-first approach
+              to solving data problems, governing enterprise data, and translating source systems
+              into trusted datasets for reporting and analysis.
             </p>
           </div>
 
@@ -787,6 +799,22 @@
       </div>
 
       <div class="row g-3 justify-content-center">
+        <div class="col-md-10">
+          <div class="section-block">
+            <div class="experience-item">
+              <div class="experience-logo experience-logo-text" aria-label="Accenture">A</div>
+              <div class="experience-content">
+                <h6 class="fw-semibold mb-1">Data Engineer, Management &amp; Governance · Accenture</h6>
+                <p class="muted small mb-2">January 25, 2027 – Present</p>
+                <p class="muted small mb-0">
+                  Working as a data engineer on management and governance solutions, applying
+                  data engineering, quality, and governance practices to reliable enterprise data.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div class="col-md-10">
           <div class="section-block">
             <div class="experience-item">
@@ -1471,10 +1499,14 @@
         <div class="col-md-10">
           <div class="section-block">
             <div class="d-flex align-items-start gap-3">
-              <img src="assets/images/education/ftw.png" alt="FTW logo" width="48" />
+              <img
+                src="assets/images/certifications/ftw-data-engineering-fellowship.jpg"
+                alt="FTW Foundation Data Engineering Scholarship certificate"
+                class="certification-badge"
+              />
               <div>
                 <h6 class="fw-semibold mb-1">Data Engineering Fellowship</h6>
-                <p class="muted mb-1">For The Women Foundation · June 2026 – October 2026</p>
+                <p class="muted mb-1">For The Women Foundation · Awarded October 24, 2026</p>
                 <p class="muted small mb-2">
                   Completed an industry-led program focused on Databricks, PySpark, SQL, data modeling,
                   pipeline development, and data governance. Delivered five end-to-end data engineering
@@ -1483,7 +1515,12 @@
                   pipeline, design decisions, and findings, demonstrating end-to-end data engineering
                   for analytics and decision support.
                 </p>
-                <button type="button" class="btn btn-secondary btn-sm mt-2" disabled aria-disabled="true">View certificate</button>
+                <a
+                  href="assets/images/certifications/ftw-data-engineering-fellowship.jpg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-primary btn-sm mt-2"
+                >View certificate <span aria-hidden="true">↗</span></a>
               </div>
             </div>
           </div>
@@ -1610,6 +1647,7 @@
         href: card.querySelector('a[href^="https://github.com"]')?.href || ""
       })).filter((project) => /Project AHON|NYC Mobility/.test(project.title));
       const experienceOrder = [
+        "Data Engineer, Management",
         "Sustainability Data Analyst",
         "Data Engineering Scholar",
         "Research Assistant II"
@@ -1617,7 +1655,7 @@
       const experience = items("#experience .section-block").map((block) => {
         const title = block.querySelector("h6")?.textContent.trim() || "";
         const paragraphs = [...block.querySelectorAll("p")].map((paragraph) => paragraph.textContent.trim()).filter(Boolean);
-        const dateIndex = paragraphs.findIndex((paragraph) => /(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}/i.test(paragraph));
+        const dateIndex = paragraphs.findIndex((paragraph) => /(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:,\s*\d{4}|-\s*\d{1,2},\s*\d{4}|$)|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}/i.test(paragraph));
         return {
           title,
           date: dateIndex >= 0 ? paragraphs[dateIndex] : "",
@@ -1652,7 +1690,7 @@
           </header>
           <section class="resume-section">
             <h2>Professional Summary</h2>
-            <p>Data Engineer with 3+ years of experience across data analysis, SQL reporting, and large-scale data quality assurance. Skilled in Databricks, PySpark, SQL, ETL pipelines, and dimensional modeling.</p>
+            <p>Data Engineer with 4+ years of experience delivering reliable data pipelines, validating large datasets, and building analytics-ready foundations. Skilled in Databricks, PySpark, SQL, ETL pipelines, dimensional modeling, data quality, and reconciliation.</p>
           </section>
           <section class="resume-section">
             <h2>Technical Skills &amp; Abilities</h2>
